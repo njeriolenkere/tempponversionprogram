@@ -5,7 +5,7 @@ int main(){
 using namespace std;
 double tempint;
 string  tempsymbol;
-cout << "*********nTemperature Conversion program ****** " << '\n';
+cout << "*********Njeri's Temperature Conversion program ****** " << '\n';
 cout << "Write a temperature? ";
 cin >> tempint;
 cout << "Enter Conversion cf, fc, ck, kc: ";
